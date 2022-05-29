@@ -5,10 +5,14 @@ Thanks for adding Anti-League to your server. There's a small process you'll nee
 3. Configure any additional options as you see fit.
 4. Enjoy!
 
+Need further help? Join the [support server](https://discord.gg/3Scnd3GvCn)!
+
+Add Anti-League to your server [here](https://discord.com/api/oauth2/authorize?client_id=967601110326050816&permissions=2052&scope=bot%20applications.commands).
 
 ***
 
-
 # Configuration Options
+
 `/ban_delay` - Set the ban delay, in minutes. 0 is instant. (Default: 15 minutes)
+
 `/alert_channel` - Set the channel where ban alerts will be sent. (Default: server's "default" channel)
